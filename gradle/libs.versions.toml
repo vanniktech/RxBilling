@@ -23,4 +23,4 @@ plugin-licensee = { module = "app.cash.licensee:licensee-gradle-plugin", version
 plugin-publish = { module = "com.vanniktech:gradle-maven-publish-plugin", version = "0.37.0" }
 
 [plugins]
-codequalitytools = { id = "com.vanniktech.code.quality.tools", version = "0.25.0" }
+codequalitytools = { id = "com.vanniktech.code.quality.tools", version = "0.26.0" }
